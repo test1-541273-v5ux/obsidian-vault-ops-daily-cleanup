@@ -1,0 +1,104 @@
+{
+  "primaryKeywords": [
+    "obsidian",
+    "vault",
+    "maintenance",
+    "writing",
+    "hygiene",
+    "productivity",
+    "pkm",
+    "knowledge",
+    "notes",
+    "ops"
+  ],
+  "secondaryKeywords": [
+    "housekeeping-tool",
+    "sidebar-tool",
+    "and-tool",
+    "backlinks",
+    "delivers-tool",
+    "ops-tool",
+    "note-tool",
+    "templates",
+    "ui-settings",
+    "and"
+  ],
+  "tags": [
+    "obsidian",
+    "vault",
+    "maintenance",
+    "writing",
+    "hygiene",
+    "productivity",
+    "pkm",
+    "knowledge",
+    "notes",
+    "ops",
+    "housekeeping-tool",
+    "sidebar-tool",
+    "and-tool",
+    "backlinks",
+    "delivers-tool",
+    "ops-tool",
+    "note-tool",
+    "templates",
+    "ui-settings",
+    "and",
+    "plugin",
+    "obsidian-plugin",
+    "analytics-events",
+    "with"
+  ],
+  "synonyms": {
+    "vault": [
+      "vault-ops",
+      "vault-workflow",
+      "vault-tool"
+    ],
+    "ui-settings": [
+      "ui-settings-ops",
+      "ui-settings-workflow",
+      "ui-settings-tool"
+    ],
+    "and": [
+      "and-ops",
+      "and-workflow",
+      "and-tool"
+    ],
+    "plugin": [
+      "plugin-ops",
+      "plugin-workflow",
+      "plugin-tool"
+    ],
+    "productivity": [
+      "focus",
+      "efficiency",
+      "workflow"
+    ],
+    "obsidian_plugin": [
+      "obsidianplugin-ops",
+      "obsidianplugin-workflow",
+      "obsidianplugin-tool"
+    ],
+    "analytics-events": [
+      "analytics-events-ops",
+      "analytics-events-workflow",
+      "analytics-events-tool"
+    ],
+    "with": [
+      "with-ops",
+      "with-workflow",
+      "with-tool"
+    ],
+    "notes": [
+      "documents",
+      "entries",
+      "knowledge"
+    ],
+    "templates": [
+      "blueprints",
+      "presets",
+      "starters"
+    ]
+  }
+}

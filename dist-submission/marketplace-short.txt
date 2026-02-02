@@ -1,0 +1,1 @@
+Vault Ops - Daily Cleanup handles daily vault housekeeping with daily note open and delivers cleanup checklist as sidebar checklist.

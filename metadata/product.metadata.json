@@ -1,0 +1,55 @@
+{
+  "generatedAt": "2026-02-02T22:15:58.959Z",
+  "product": {
+    "slug": "vault-ops-daily-cleanup",
+    "name": "Vault Ops - Daily Cleanup",
+    "description": "Vault Ops - Daily Cleanup handles daily vault housekeeping with daily note open and delivers cleanup checklist as sidebar checklist.",
+    "version": "0.1.1",
+    "license": "MIT"
+  },
+  "target": {
+    "platform": "obsidian_plugin",
+    "productType": "plugin"
+  },
+  "modules": [
+    "ui_settings",
+    "storage",
+    "analytics_events"
+  ],
+  "marketplace": {
+    "pricingModel": "free",
+    "price": 0,
+    "keywords": [
+      "obsidian",
+      "vault",
+      "maintenance",
+      "writing",
+      "hygiene",
+      "productivity",
+      "pkm",
+      "knowledge",
+      "notes",
+      "ops",
+      "daily",
+      "cleanup",
+      "housekeeping",
+      "note",
+      "open",
+      "checklist",
+      "sidebar",
+      "for",
+      "reliable",
+      "and"
+    ]
+  },
+  "branding": {
+    "author": "YourCompany",
+    "website": "https://example.com",
+    "supportEmail": "support@example.com"
+  },
+  "adapter": {
+    "id": "obsidian_plugin",
+    "displayName": "Obsidian Community Plugin",
+    "kind": "plugin"
+  }
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Vault Ops - Daily Cleanup placeholder">
+  <rect width="512" height="512" fill="#E5E7EB" />
+  <rect x="8" y="8" width="496" height="496" fill="none" stroke="#9CA3AF" stroke-width="2" />
+  <text x="50%" y="45%" dominant-baseline="middle" text-anchor="middle" font-family="Arial" font-size="25" fill="#111827">Vault Ops - Daily Cleanup</text>
+  <text x="50%" y="56%" dominant-baseline="middle" text-anchor="middle" font-family="Arial" font-size="14" fill="#374151">icon 512x512</text>
+</svg>

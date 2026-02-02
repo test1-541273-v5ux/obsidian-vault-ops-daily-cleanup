@@ -1,0 +1,6 @@
+/* Vault Ops - Daily Cleanup styles */
+.vault-ops-daily-cleanup-panel {
+  border: 1px solid var(--background-modifier-border);
+  padding: 12px;
+  border-radius: 8px;
+}

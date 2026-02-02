@@ -1,0 +1,10 @@
+{
+  "id": "vault-ops-daily-cleanup",
+  "name": "Vault Ops - Daily Cleanup",
+  "version": "0.1.1",
+  "minAppVersion": "1.5.0",
+  "description": "Vault Ops - Daily Cleanup handles daily vault housekeeping with daily note open and delivers cleanup checklist as sidebar checklist.",
+  "author": "YourCompany",
+  "authorUrl": "https://example.com",
+  "isDesktopOnly": false
+}

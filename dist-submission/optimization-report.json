@@ -1,0 +1,109 @@
+{
+  "productDir": "/Users/hleb/Фабрика фабрик/generated/p1-obs/obsidian_plugin-vault-ops/vault-ops-daily-cleanup",
+  "platform": "obsidian_plugin",
+  "generatedAt": "1970-01-01T00:00:00.000Z",
+  "maxShort": 140,
+  "selectedVariant": 0,
+  "selectedScore": 100,
+  "selectedValid": true,
+  "applyBest": true,
+  "listingUpdated": true,
+  "candidates": [
+    {
+      "variantId": 0,
+      "title": "Vault Ops - Daily Cleanup",
+      "short": "Vault Ops - Daily Cleanup handles daily vault housekeeping with daily note open and delivers cleanup checklist as sidebar checklist.",
+      "hook": "Vault Ops - Daily Cleanup handles daily vault housekeeping with daily note open and delivers cleanup checklist as sidebar checklist.",
+      "score": 100,
+      "valid": true,
+      "reasons": [
+        "+10 keywords present (20)",
+        "+10 tags coverage is strong (25)",
+        "+10 short description length is strong (132)",
+        "+15 listing has all required sections",
+        "+10 screenshots present (3)",
+        "+0 pricing model is free"
+      ]
+    },
+    {
+      "variantId": 1,
+      "title": "vault ops - daily cleanup",
+      "short": "Vault Ops - Daily Cleanup handles daily vault housekeeping with daily note open and delivers cleanup checklist as sidebar checklist. Optimi…",
+      "hook": "Vault Ops - Daily Cleanup handles daily vault housekeeping with daily note open and delivers cleanup checklist as sidebar checklist. Optimi…\nTurn one config into repeatable release bundles. Focus: Housekeeping Tool Ops.",
+      "score": 100,
+      "valid": true,
+      "reasons": [
+        "+10 keywords present (20)",
+        "+10 tags coverage is strong (25)",
+        "+10 short description length is strong (140)",
+        "+15 listing has all required sections",
+        "+10 screenshots present (3)",
+        "+0 pricing model is free"
+      ]
+    },
+    {
+      "variantId": 2,
+      "title": "vault ops - daily cleanup",
+      "short": "Vault Ops - Daily Cleanup handles daily vault housekeeping with daily note open and delivers cleanup checklist as sidebar checklist. Optimi…",
+      "hook": "Vault Ops - Daily Cleanup handles daily vault housekeeping with daily note open and delivers cleanup checklist as sidebar checklist. Optimi…\nDesigned for teams that publish at scale. Focus: Sidebar Tool Ops.",
+      "score": 100,
+      "valid": true,
+      "reasons": [
+        "+10 keywords present (20)",
+        "+10 tags coverage is strong (25)",
+        "+10 short description length is strong (140)",
+        "+15 listing has all required sections",
+        "+10 screenshots present (3)",
+        "+0 pricing model is free"
+      ]
+    },
+    {
+      "variantId": 3,
+      "title": "vault ops - daily cleanup: housekeeping tool",
+      "short": "Vault Ops - Daily Cleanup handles daily vault housekeeping with daily note open and delivers cleanup checklist as sidebar checklist. Optimi…",
+      "hook": "Vault Ops - Daily Cleanup handles daily vault housekeeping with daily note open and delivers cleanup checklist as sidebar checklist. Optimi…\nTurn one config into repeatable release bundles. Focus: Open Tool.",
+      "score": 100,
+      "valid": true,
+      "reasons": [
+        "+10 keywords present (20)",
+        "+10 tags coverage is strong (25)",
+        "+10 short description length is strong (140)",
+        "+15 listing has all required sections",
+        "+10 screenshots present (3)",
+        "+0 pricing model is free"
+      ]
+    },
+    {
+      "variantId": 4,
+      "title": "vault ops - daily cleanup: housekeeping tool",
+      "short": "Vault Ops - Daily Cleanup handles daily vault housekeeping with daily note open and delivers cleanup checklist as sidebar checklist. Built…",
+      "hook": "Vault Ops - Daily Cleanup handles daily vault housekeeping with daily note open and delivers cleanup checklist as sidebar checklist. Built…\nTurn one config into repeatable release bundles. Focus: Vault Ops.",
+      "score": 100,
+      "valid": true,
+      "reasons": [
+        "+10 keywords present (20)",
+        "+10 tags coverage is strong (25)",
+        "+10 short description length is strong (139)",
+        "+15 listing has all required sections",
+        "+10 screenshots present (3)",
+        "+0 pricing model is free"
+      ]
+    },
+    {
+      "variantId": 5,
+      "title": "obsidian vault ops - daily cleanup",
+      "short": "Vault Ops - Daily Cleanup handles daily vault housekeeping with daily note open and delivers cleanup checklist as sidebar checklist. Built…",
+      "hook": "Vault Ops - Daily Cleanup handles daily vault housekeeping with daily note open and delivers cleanup checklist as sidebar checklist. Built…\nBuilt for manual submission ops with deterministic outputs. Focus: And Tool Workflow.",
+      "score": 100,
+      "valid": true,
+      "reasons": [
+        "+10 keywords present (20)",
+        "+10 tags coverage is strong (25)",
+        "+10 short description length is strong (139)",
+        "+15 listing has all required sections",
+        "+10 screenshots present (3)",
+        "+0 pricing model is free"
+      ]
+    }
+  ]
+}
